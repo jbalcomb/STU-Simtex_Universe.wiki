@@ -14,9 +14,9 @@
 | Master of Magic | 1.10 | 1994-10-14 | Patch |
 | Master of Magic | 1.20 | 1994-11-18 | Patch |
 | Master of Magic | 1.31 | 1995-03-03 | Patch; ? Microprose CD Release ? |
-| 1830: Railroads & Robber Barons | | 1995-03-17 | |
+| 1830: Railroads & Robber Barons | | 1995-03-17 | Avalon Hill adaptation |
 | Master of Orion 2 | | 1996-10-31 | "Master of Orion II: Battle of Antares" |
-| Metal Lords (Mech Lords) | Demo | 1995-05-06 | Unfinished |
+| Metal Lords | Demo | 1995-05-06 | Unfinished; AKA Mech Lords, MechWars  |
 | Guardians | | | Unreleased; Unfinished |
 | Civizard Majutsu no Keifu | | 1997 | Non-Simtex; Playstation adaptation of 'Master of Magic' |
 | Metroid Prime | | | Non-Simtex; Steve Barcia, as EP at Retro Studios |
