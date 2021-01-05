@@ -15,7 +15,7 @@
 | Master of Magic | 1.20 | 1994-11-18 | Patch |
 | Master of Magic | 1.31 | 1995-03-03 | Patch; ? Microprose CD Release ? |
 | 1830: Railroads & Robber Barons | | 1995-03-17 | |
-| Master of Orion 2 | | 1996-10-31 | "Master of Orion 2 - Battle of Antares" |
+| Master of Orion 2 | | 1996-10-31 | "Master of Orion II: Battle of Antares" |
 | Metal Lords (Mech Lords) | Demo | 1995-05-06 | Unfinished |
 | Guardians | | | Unreleased; Unfinished |
 | Civizard Majutsu no Keifu | | 1997 | Non-Simtex; Playstation adaptation of 'Master of Magic' |
