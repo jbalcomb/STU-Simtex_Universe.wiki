@@ -12,7 +12,7 @@ Obfuscator: N/A
 Encrypter: N/A
 External Libraries:
 -Audio: Audio Interface Library (AIL) [>=v2.0]
--Video: ?
+-Video: ? (? Borland BGI ?)
 -Keyboard: ?
 -Mouse: ?
 -Memory: ?
@@ -27,7 +27,7 @@ Obfuscator: N/A
 Encrypter: N/A
 External Libraries:
 -Audio: Audio Interface Library (AIL) [>=v2.0]
--Video: ?
+-Video: ? (? Borland BGI ?)
 -Keyboard: ?
 -Mouse: ?
 -Memory: ?
