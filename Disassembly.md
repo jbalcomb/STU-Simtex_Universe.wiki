@@ -10,6 +10,12 @@ Packer: N/A
 Compressor: N/A
 Obfuscator: N/A
 Encrypter: N/A
+External Libraries:
+-Audio: Audio Interface Library (AIL) [>=v2.0]
+-Video: ?
+-Keyboard: ?
+-Mouse: ?
+-Memory: ?
 
 WIZARDS.EXE
 Compiler: Borland C++ v3.0 (1991)
@@ -19,6 +25,12 @@ Packer: N/A
 Compressor: N/A
 Obfuscator: N/A
 Encrypter: N/A
+External Libraries:
+-Audio: Audio Interface Library (AIL) [>=v2.0]
+-Video: ?
+-Keyboard: ?
+-Mouse: ?
+-Memory: ?
 
 ITEMMAKE.EXE
 Compiler: 
