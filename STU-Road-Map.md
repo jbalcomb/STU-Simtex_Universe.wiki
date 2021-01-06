@@ -1,9 +1,9 @@
 # Road-Map - Simtex Universe
 
 
-[] LBX  
-[] Dasm  
-[] Rasm  
+[] LBX - Format, Documentation, Contents; Pack/Unpack/Repack; Browse, View/Play;  
+[] Disassembly (Dasm) - IDA, Ghirda, Radare, Sourcer;  
+[] Reassembly (Rasm) - In-Line Assembly in C;  
 
 [] MoM  
 [] MoO1  
