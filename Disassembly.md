@@ -12,7 +12,7 @@ Obfuscator: N/A
 Encrypter: N/A
 External Libraries:
 -Audio: Audio Interface Library (AIL) [>=v2.0]
--Video: ? (? Borland BGI ?)
+-Video: ? (! Borland BGI)
 -Keyboard: ?
 -Mouse: ?
 -Memory: ?
@@ -27,7 +27,7 @@ Obfuscator: N/A
 Encrypter: N/A
 External Libraries:
 -Audio: Audio Interface Library (AIL) [>=v2.0]
--Video: ? (? Borland BGI ?)
+-Video: ? (! Borland BGI)
 -Keyboard: ?
 -Mouse: ?
 -Memory: ?
@@ -49,7 +49,7 @@ Packer: ?
 Compressor: N/A
 Obfuscator: N/A
 Encrypter: N/A
-
+NOTE: This is MicroProse's installer app. - same as in Darklands, etc.
 ```
 ```
 MoO1130
